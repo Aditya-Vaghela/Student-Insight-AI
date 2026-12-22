@@ -76,3 +76,30 @@ Student_Insight_AI/
 ## Model approach
 
 Two scikit-learn pipelines use an 80/20 hold-out split and fixed random seed (`42`): a Random Forest Regressor predicts `G3`, while a Random Forest Classifier predicts whether `G3` is at least 10. Permutation importance describes global model behaviour on the held-out data; it does not establish causation or explain an individual prediction.
+
+
+---
+
+## Project Screenshots
+
+### 1. Student Performance Prediction
+![Predict Page](screenshots/01_predict.png)
+
+### 2. Compare Scenarios
+![Compare Scenarios](screenshots/02_compare.png)
+
+### 3. Batch Analysis
+![Batch Analysis](screenshots/03_batch_analysis.png)
+
+### 4. Analytics Dashboard
+![Analytics Dashboard](screenshots/04_analytics.png)
+
+### 5. Model Evaluation & Explainability
+![Model Explainability](screenshots/05_model.png)
+
+### 6. Dataset Preview
+![Dataset](screenshots/06_dataset.png)
+
+### 7. GitHub Repository
+![GitHub Repository](screenshots/07_github.png)
+
