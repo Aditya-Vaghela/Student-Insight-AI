@@ -1,0 +1,1 @@
+Add fresh screenshots of the current upgraded Streamlit app here after running it locally. Suggested captures: single prediction, scenario comparison, batch analysis, analytics, and model explainability/evaluation. Do not use screenshots from the earlier app version because its interface does not show the current features.

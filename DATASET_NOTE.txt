@@ -1,0 +1,3 @@
+The bundled student_performance_dataset.csv contains 800 simulated rows created for educational demonstration. It is not real student data and must not be used to make real academic decisions.
+
+The sample_batch_100_students.csv file is also a synthetic demonstration file containing 100 input rows for testing the Batch analysis tab. It does not contain the target G3 column because the app predicts that value.
